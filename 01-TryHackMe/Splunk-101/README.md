@@ -1,5 +1,6 @@
 # Splunk 101
 platform: TryHackMe
+
 category: SIEM / Log Analysis
 ## Lab objectives
 To be completed
