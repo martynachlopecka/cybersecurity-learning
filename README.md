@@ -17,6 +17,7 @@ Areas of learning
 - MITRE ATT&CK
 
 Practical Labs
+
 I document my practical exercises and learning progress from TryHackMe
 
 Goals
