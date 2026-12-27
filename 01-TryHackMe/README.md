@@ -1,8 +1,8 @@
-TryHackMe labs
+# TryHackMe labs
 
 This section contains my practical cybersecurity exercises completed on TryHackMe
 
-Learning areas
+## Learning areas
 - SOC fundamentals
 - SIEM and Log Analysis
 - Splunk
